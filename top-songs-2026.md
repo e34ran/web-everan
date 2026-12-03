@@ -1,190 +1,194 @@
-1. **Fade Away** — A Country Western — 45 plays
-2. **We Might as Well Be Strangers** — Weezer — 42 plays
-3. **Dior** — feeble little horse — 41 plays
-4. **Soft to Touch** — Narrow Head — 38 plays
-5. **Moments of Clarity** — Narrow Head — 33 plays
-6. **Inertia Creeps** — Massive Attack — 31 plays
-7. **my kiss era** — bar italia — 31 plays
-8. **Shopping** — feeble little horse — 31 plays
-9. **The Fountain** — DIIV — 28 plays
-10. **Hello Euphoria** — Turnover — 28 plays
-11. **Kid** — DIIV — 27 plays
-12. **skinny/baby** — Her New Knife — 27 plays
-13. **Into Me - 2023 Remaster** — Glare — 27 plays
-14. **NOCD** — bar italia — 25 plays
-15. **Blank - 2023 Remaster** — Glare — 25 plays
-16. **Dizzy On the Comedown** — Turnover — 25 plays
-17. **Take My Head** — Turnover — 24 plays
-18. **Stare at the Sun** — Ringo Deathstarr — 24 plays
-19. **Quantify** — NODEGA, BODEGA — 21 plays
-20. **Insufferable** — Parquet Courts — 21 plays
-21. **Missus Morality** — bar italia — 20 plays
-22. **Brightest Star** — Ringo Deathstarr — 19 plays
-23. **Void in Blue** — Glare — 18 plays
-24. **Thrown** — BODEGA — 18 plays
-25. **Flesh & Solitude** — Narrow Head — 18 plays
-26. **Like Slow Disappearing** — Turnover — 18 plays
-27. **I wanna mode this yah know [151 BPM]** — Vegyn — 18 plays
-28. **Relay** — trauma ray — 17 plays
-29. **AMG got mind control over me** — Father — 17 plays
-30. **On Edge** — A Country Western — 17 plays
-31. **Collect Sadness** — Whirr — 17 plays
-32. **F.O.B.** — bar italia — 17 plays
-33. **fafo** — Zack Fox — 16 plays
-34. **Do Not Enter - 2023 Remaster** — Glare — 16 plays
-35. **Make It Hurt** — Narrow Head — 16 plays
-36. **Mary** — Alex G — 16 plays
-37. **Slugshot** — A Country Western — 16 plays
-38. **DMT** — feeble little horse — 16 plays
-39. **Paris** — feeble little horse — 16 plays
-40. **Dissolved Girl** — Massive Attack, Sarah Jay Hawley — 15 plays
-41. **Taker** — DIIV — 15 plays
-42. **Necrosis** — Narrow Head — 15 plays
-43. **Rich** — Yard Act — 15 plays
-44. **Gearhead** — Narrow Head — 15 plays
-45. **Cradle** — feeble little horse — 15 plays
-46. **Kute** — Alex G — 15 plays
-47. **Hannibal** — trauma ray — 14 plays
-48. **The Beginning of the End** — Headache — 14 plays
-49. **Exchange** — Massive Attack — 14 plays
-50. **Womp Womp** — Valee, Jeremih — 14 plays
-51. **Blue Collar Love - Silver Album Version** — Starflyer 59 — 14 plays
-52. **Heavy Metal Suicide** — Ringo Deathstarr — 14 plays
-53. **Cowbella** — bar italia — 14 plays
-54. **you made me realise** — my bloody valentine — 14 plays
-55. **Trepanation** — Narrow Head — 14 plays
-56. **Sunday** — Narrow Head — 14 plays
-57. **Intrapersonal** — Turnover — 14 plays
-58. **Ugly Brunette** — Horse Jumper of Love — 14 plays
-59. **Baby Beluga** — Raffi — 14 plays
-60. **In the Waiting Room** — A Country Western — 14 plays
-61. **Voicemail** — A Country Western — 14 plays
-62. **Kick The Tragedy** — Drop Nineteens — 13 plays
-63. **Fear of Flying** — Bowery Electric — 13 plays
-64. **Duelist** — True Widow — 13 plays
-65. **Name Escape** — BODEGA — 13 plays
-66. **Elastic** — Joey Purp — 13 plays
-67. **Delano Door** — Narrow Head — 13 plays
-68. **The Comedown** — Narrow Head — 13 plays
-69. **Breakup Song** — Narrow Head — 13 plays
-70. **Good** — A Country Western — 13 plays
-71. **Mussel** — A Country Western — 13 plays
-72. **brutal** — Olivia Rodrigo — 13 plays
-73. **Threshold** — Turnover — 13 plays
-74. **Sunglasses** — Black Country, New Road — 12 plays
-75. **Trip Like I Do** — The Crystal Method — 12 plays
-76. **Turnstile Blues** — Autolux — 12 plays
-77. **Without Stopping** — Bowery Electric — 12 plays
-78. **In Amber** — DIIV — 12 plays
-79. **Tohogd** — Angine de Poitrine — 12 plays
-80. **Grind** — trauma ray — 12 plays
-81. **Nurse!** — bar italia — 12 plays
-82. **A House Wife Love Song** — Starflyer 59 — 12 plays
-83. **Don't Forget Me** — Red Hot Chili Peppers — 12 plays
-84. **The World** — Narrow Head — 12 plays
-85. **Stateside** — PinkPantheress — 12 plays
-86. **Go Away** — Weezer — 12 plays
-87. **Treehouse** — Alex G — 12 plays
-88. **Love Sick** — Narrow Head — 12 plays
-89. **Dinosaur Stomp** — Mother Goose Club — 12 plays
-90. **Black Milk** — Massive Attack, Elizabeth Fraser — 11 plays
-91. **Fabienk** — Angine de Poitrine — 11 plays
-92. **Crazy for You - Alternative Version (Demo Version)** — Slowdive — 11 plays
-93. **Duel Overhead Cam - Gold Album Version** — Starflyer 59 — 11 plays
-94. **Risk** — Deftones — 11 plays
-95. **Mascara** — Deftones — 11 plays
-96. **Hare Tarot Lies** — No Joy — 11 plays
-97. **Handful** — Father — 11 plays
-98. **Rosemary** — Deftones — 11 plays
-99. **Drinking the Juice Blues - Remastered 2025** — The Growlers — 11 plays
-100. **New Scream** — Turnover — 11 plays
-101. **Bodega Birth** — BODEGA — 11 plays
-102. **Fine Day** — Narrow Head — 11 plays
-103. **Once Upon a Freak** — Ringo Deathstarr — 11 plays
-104. **The Real** — Narrow Head — 11 plays
-105. **T.W.I.N.** — Narrow Head — 11 plays
-106. **Harnessed in Slums** — Archers of Loaf — 11 plays
-107. **Drive It All over Me** — my bloody valentine — 11 plays
-108. **Diazepam** — Turnover — 11 plays
-109. **Ensenada** — Sublime — 11 plays
-110. **She's Rolling** — Parquet Courts — 10 plays
-111. **Skull Eyes** — True Widow — 10 plays
-112. **Y U Make It Hurt Like This** — Father — 10 plays
-113. **Reflected** — DIIV — 10 plays
-114. **Doers** — BODEGA — 10 plays
-115. **In Your Way** — Gleemer — 10 plays
-116. **The Coffin Was So Light I Thought It Might Float Away** — Eiafuawn — 10 plays
-117. **HOLIDAY** — Turnstile — 10 plays
-118. **D>E>A>T>H>M>E>T>A>L** — Panchiko — 10 plays
-119. **Bexy** — Karen Dió — 10 plays
-120. **Forever** — Luster — 10 plays
-121. **Sick Ride** — Karen Dió — 10 plays
-122. **I Would Hate You If I Could** — Turnover — 10 plays
-123. **Caroline** — Narrow Head — 10 plays
-124. **purepurepure** — Her New Knife — 10 plays
-125. **I Don't Want to Lose This** — Ringo Deathstarr — 10 plays
-126. **Keep It Moving** — Turnstile — 10 plays
-127. **Losing a Whole Year** — Third Eye Blind — 10 plays
-128. **Dumb** — Nirvana — 10 plays
-129. **vitamin beauty** — Her New Knife — 10 plays
-130. **True romance** — PinkPantheress — 10 plays
-131. **The Dress Looks Nice on You** — Sufjan Stevens — 10 plays
-132. **Killin' On Demand** — Freddie Dredd — 10 plays
-133. **Man Next Door** — Massive Attack, Horace Andy — 9 plays
-134. **Beat** — Bowery Electric — 9 plays
-135. **Horsehead** — DIIV — 9 plays
-136. **unwind** — Glixen — 9 plays
-137. **Stoned and Starving** — Parquet Courts — 9 plays
-138. **Blue Line Baby** — Nothing — 9 plays
-139. **Truisms 4 Dummies** — Headache — 9 plays
-140. **Slug Night** — No Joy — 9 plays
-141. **Empty Words** — Bowery Electric — 9 plays
-142. **Spiral Again** — Whirr — 9 plays
-143. **Girls @ (feat. Chance the Rapper)** — Joey Purp, Chance the Rapper — 9 plays
-144. **Ya Ya** — Naked Giants — 9 plays
-145. **Show Me the Truth of Your Love** — Ringo Deathstarr — 9 plays
-146. **Fuct** — Money — 9 plays
-147. **Without Msg I Am Nothing - 2024 Remaster** — Mclusky — 9 plays
-148. **Humming** — Turnover — 9 plays
-149. **Territorial Call of the Female** — BODEGA — 9 plays
-150. **Stellar** — Incubus — 9 plays
-151. **Norf Norf** — Vince Staples — 9 plays
-152. **A/B Machines** — Sleigh Bells — 9 plays
-153. **FUN!** — Vince Staples — 9 plays
-154. **Nervous Habits** — Narrow Head — 9 plays
-155. **Guess What** — NODEGA, BODEGA — 9 plays
-156. **Cutting My Fingers Off** — Turnover — 9 plays
-157. **Horsey Girl Rider** — bar italia — 9 plays
-158. **About a Girl** — Nirvana — 9 plays
-159. **Rot In Helvetica** — NODEGA, BODEGA — 9 plays
-160. **Stainless Steel** — Glitterer — 9 plays
-161. **Statuette On The Console** — BODEGA — 9 plays
-162. **Cool Job** — Telehealth — 9 plays
-163. **Outside!** — Vince Staples — 9 plays
-164. **punkt** — bar italia — 9 plays
-165. **Throw It** — Father — 9 plays
-166. **Bloom** — Glare — 9 plays
-167. **Novacane** — Frank Ocean — 8 plays
-168. **Otherside** — Red Hot Chili Peppers — 8 plays
-169. **In Your Arms** — Ringo Deathstarr — 8 plays
-170. **God Help the One's You Love** — Ringo Deathstarr — 8 plays
-171. **Bobby** — Alex G — 8 plays
-172. **Against the World** — Luster — 8 plays
-173. **Digital Bath** — Deftones — 8 plays
-174. **The LA Sound** — Weezer — 8 plays
-175. **Teardrop** — Massive Attack, Elizabeth Fraser — 8 plays
-176. **In Slow Time** — Narrow Head — 8 plays
-177. **His Love Just Washed Away** — Swirlies — 8 plays
-178. **Disease** — Ringo Deathstarr — 8 plays
-179. **Night Tryst** — Narrow Head — 8 plays
-180. **Risingson** — Massive Attack — 8 plays
-181. **12r** — Her New Knife — 8 plays
-182. **Ember** — trauma ray — 8 plays
-183. **Just Like You** — Ringo Deathstarr — 8 plays
-184. **Raw Blue** — Whirr — 8 plays
-185. **C.E.O.** — Weezer — 8 plays
-186. **Medicine** — Narrow Head — 8 plays
-187. **Gazin** — Ringo Deathstarr — 8 plays
-188. **Between Tides** — DIIV — 8 plays
-189. **Ashtray** — Narrow Head — 8 plays
-190. **changer** — bar italia — 8 plays
+# Top Songs 2026 — Combined
+
+190 tracks, ranked by total plays. Each track carries links to the services where it appears: AM, Spotify, and TIDAL. Use the TIDAL link as the switcher — open a track there to jump to the same track on the other services.
+
+1. **Fade Away** — A Country Western — 45 plays — [AM](https://music.apple.com/us/song/fade-away/1514926284) [TIDAL](https://tidal.com/track/142583013/u)
+2. **We Might as Well Be Strangers** — Weezer — 42 plays — [AM](https://music.apple.com/us/song/we-might-as-well-be-strangers/6772365051) [TIDAL](https://tidal.com/track/562999120/u)
+3. **Dior** — feeble little horse — 41 plays — [AM](https://music.apple.com/us/song/dior/1892136721) [TIDAL](https://tidal.com/track/514618626/u)
+4. **Soft to Touch** — Narrow Head — 38 plays — [AM](https://music.apple.com/us/song/soft-to-touch/1650648245) [Spotify](https://open.spotify.com/track/62q7xYArt9ORYa3uGZEI7b) [TIDAL](https://tidal.com/track/255177591/u)
+5. **Moments of Clarity** — Narrow Head — 33 plays — [AM](https://music.apple.com/us/song/moments-of-clarity/1650647961) [Spotify](https://open.spotify.com/track/35abwQmAZvwCPBPzuXWob1) [TIDAL](https://tidal.com/track/255177578/u)
+6. **Inertia Creeps** — Massive Attack — 31 plays — [Spotify](https://open.spotify.com/track/3N2UhXZI4Gf64Ku3cCjz2g) [TIDAL](https://tidal.com/track/115538448/u)
+7. **my kiss era** — bar italia — 31 plays — [AM](https://music.apple.com/us/song/my-kiss-era/1678575681) [Spotify](https://open.spotify.com/track/6MloJnqpzAI5NmYB07iI44) [TIDAL](https://tidal.com/track/291642685/u)
+8. **Shopping** — feeble little horse — 31 plays — [AM](https://music.apple.com/us/song/shopping/1892136731) [TIDAL](https://tidal.com/track/514618631/u)
+9. **The Fountain** — DIIV — 28 plays — [AM](https://music.apple.com/us/song/the-fountain/6790597255) [TIDAL](https://tidal.com/track/547881589/u)
+10. **Hello Euphoria** — Turnover — 28 plays — [AM](https://music.apple.com/us/song/hello-euphoria/1493926985) [Spotify](https://open.spotify.com/track/2nrnyJRJskfRJ3klPF5Owm) [TIDAL](https://tidal.com/track/421069584/u)
+11. **Kid** — DIIV — 27 plays — [AM](https://music.apple.com/us/song/kid/6790597256) [TIDAL](https://tidal.com/track/572393583/u)
+12. **skinny/baby** — Her New Knife — 27 plays — [AM](https://music.apple.com/us/song/skinnybaby/1790523095) [Spotify](https://open.spotify.com/track/0Cbam1l21ueridYW9kKmP7) [TIDAL](https://tidal.com/track/411641411/u)
+13. **Into Me** — Glare — 27 plays — [Spotify](https://open.spotify.com/track/7eNEr2Hidx5smpUCvs6LzC) [TIDAL](https://tidal.com/track/287248582/u)
+14. **NOCD** — bar italia — 25 plays — [Spotify](https://open.spotify.com/track/7bOQ9cB6HjBF7MGkVZahPU) [TIDAL](https://tidal.com/track/291642691/u)
+15. **Blank - 2023 Remaster** — Glare — 25 plays — [Spotify](https://open.spotify.com/track/7xXFPKo0us7h8kHCKV9S9B) [TIDAL](https://tidal.com/track/287248583/u)
+16. **Dizzy On the Comedown** — Turnover — 25 plays — [AM](https://music.apple.com/us/song/dizzy-on-the-comedown/1493927292) [TIDAL](https://tidal.com/track/421069586/u)
+17. **Take My Head** — Turnover — 24 plays — [AM](https://music.apple.com/us/song/take-my-head/1493927646) [TIDAL](https://tidal.com/track/421069591/u)
+18. **Stare at the Sun** — Ringo Deathstarr — 24 plays — [AM](https://music.apple.com/us/song/stare-at-the-sun/1061194195) [Spotify](https://open.spotify.com/track/5pvmhSKAEGovYtUQW8xqJp) [TIDAL](https://tidal.com/track/54359703/u)
+19. **Quantify** — NODEGA, BODEGA — 21 plays — [Spotify](https://open.spotify.com/track/2q22gkYe7JUjKZ4I2VW9Um) [TIDAL](https://tidal.com/track/498135154/u)
+20. **Insufferable** — Parquet Courts — 21 plays — [Spotify](https://open.spotify.com/track/5EFK2xyqdQpbe3NNfU0mmI) [TIDAL](https://tidal.com/track/37775414/u)
+21. **Missus Morality** — bar italia — 20 plays — [Spotify](https://open.spotify.com/track/6PGohMMdRXwYmRUav6kSlG) [TIDAL](https://tidal.com/track/291642687/u)
+22. **Brightest Star** — Ringo Deathstarr — 19 plays — [AM](https://music.apple.com/us/song/brightest-star/557179548) [TIDAL](https://tidal.com/track/17005407/u)
+23. **Void in Blue** — Glare — 18 plays — [Spotify](https://open.spotify.com/track/0eZjwNa0wGZSzsOnt4T2hG) [TIDAL](https://tidal.com/track/287248585/u)
+24. **Thrown** — BODEGA — 18 plays — [Spotify](https://open.spotify.com/track/33GiT4ohochQzkF73IeWON) [TIDAL](https://tidal.com/track/202104609/u)
+25. **Flesh & Solitude** — Narrow Head — 18 plays — [AM](https://music.apple.com/us/song/flesh-solitude/1650648238) [TIDAL](https://tidal.com/track/255177588/u)
+26. **Like Slow Disappearing** — Turnover — 18 plays — [AM](https://music.apple.com/us/song/like-slow-disappearing/1493927310) [TIDAL](https://tidal.com/track/421069589/u)
+27. **I wanna mode this yah know [151 BPM]** — Vegyn — 18 plays — [AM](https://music.apple.com/us/song/i-wanna-mode-this-yah-know-151-bpm/1598642537) [TIDAL](https://tidal.com/track/212831171/u)
+28. **Relay** — trauma ray — 17 plays — [Spotify](https://open.spotify.com/track/3vuG06ETVyqQlxW2wbBVjg) [TIDAL](https://tidal.com/track/128094230/u)
+29. **AMG got mind control over me** — Father — 17 plays — [Spotify](https://open.spotify.com/track/5GIzinw6uCSHOKjPmJCSx7) [TIDAL](https://tidal.com/track/494006466/u)
+30. **On Edge** — A Country Western — 17 plays — [AM](https://music.apple.com/us/song/on-edge/1514926282) [TIDAL](https://tidal.com/track/142583011/u)
+31. **Collect Sadness** — Whirr — 17 plays — [AM](https://music.apple.com/us/song/collect-sadness/1852882351) [Spotify](https://open.spotify.com/track/4hvlujjhxIOuCFLYZWZMDb) [TIDAL](https://tidal.com/track/473805762/u)
+32. **F.O.B.** — bar italia — 17 plays — [AM](https://music.apple.com/us/song/fob/1678575687) [Spotify](https://open.spotify.com/track/4P9p5p2Aa3gQMBYMhpbtEz) [TIDAL](https://tidal.com/track/291642686/u)
+33. **fafo** — Zack Fox — 16 plays — [Spotify](https://open.spotify.com/track/59N5Xs2k47ESLEeRB84hWW) [TIDAL](https://tidal.com/track/301280921/u)
+34. **Do Not Enter - 2023 Remaster** — Glare — 16 plays — [Spotify](https://open.spotify.com/track/3zRAgsGmuuLl7gMPssLxyj) [TIDAL](https://tidal.com/track/287248584/u)
+35. **Make It Hurt** — Narrow Head — 16 plays — [AM](https://music.apple.com/us/song/make-it-hurt/1526194574) [TIDAL](https://tidal.com/track/150861480/u)
+36. **Mary** — Alex G — 16 plays — [AM](https://music.apple.com/us/song/mary/1483272815) [Spotify](https://open.spotify.com/track/4p9iQNEmsIGkB6eG8Val8n) [TIDAL](https://tidal.com/track/119743573/u)
+37. **Slugshot** — A Country Western — 16 plays — [AM](https://music.apple.com/us/song/slugshot/1514926283) [TIDAL](https://tidal.com/track/142583012/u)
+38. **DMT** — feeble little horse — 16 plays — [AM](https://music.apple.com/us/song/dmt/1892136733) [TIDAL](https://tidal.com/track/514618632/u)
+39. **Paris** — feeble little horse — 16 plays — [AM](https://music.apple.com/us/song/paris/1892136723) [TIDAL](https://tidal.com/track/514618627/u)
+40. **Dissolved Girl** — Massive Attack, Sarah Jay Hawley — 15 plays — [Spotify](https://open.spotify.com/track/0oeEqyEAavgPfFxDYvjAP6) [TIDAL](https://tidal.com/track/115538450/u)
+41. **Taker** — DIIV — 15 plays — [Spotify](https://open.spotify.com/track/74lzLoQ0iZ45K6i0Baw3Hf) [TIDAL](https://tidal.com/track/544767782/u)
+42. **Necrosis** — Narrow Head — 15 plays — [Spotify](https://open.spotify.com/track/46FwqZts74DdH7mWvG1SpG) [TIDAL](https://tidal.com/track/150860578/u)
+43. **Rich** — Yard Act — 15 plays — [AM](https://music.apple.com/us/song/rich/1579562006) [TIDAL](https://tidal.com/track/212456342/u)
+44. **Gearhead** — Narrow Head — 15 plays — [AM](https://music.apple.com/us/song/gearhead/1650648068) [TIDAL](https://tidal.com/track/255177586/u)
+45. **Cradle** — feeble little horse — 15 plays — [AM](https://music.apple.com/us/song/cradle/1892136726) [TIDAL](https://tidal.com/track/514618628/u)
+46. **Kute** — Alex G — 15 plays — [AM](https://music.apple.com/us/song/kute/1483272813) [TIDAL](https://tidal.com/track/119743571/u)
+47. **Hannibal** — trauma ray — 14 plays — [Spotify](https://open.spotify.com/track/3tvewqNpipjcxlaNMPKXtF) [TIDAL](https://tidal.com/track/469692867/u)
+48. **The Beginning of the End** — Headache — 14 plays — [Spotify](https://open.spotify.com/track/1MPtLlyuB1X78TeammWxy9) [TIDAL](https://tidal.com/track/294430555/u)
+49. **Exchange** — Massive Attack — 14 plays — [Spotify](https://open.spotify.com/track/2HuMQkNVpFIsur2cRWWQmX) [TIDAL](https://tidal.com/track/115538449/u)
+50. **Womp Womp** — Valee, Jeremih — 14 plays — [Spotify](https://open.spotify.com/track/1G5ho820Xi2Qu3HsBZ26ft) [TIDAL](https://tidal.com/track/88487235/u)
+51. **Blue Collar Love - Silver Album Version** — Starflyer 59 — 14 plays — [Spotify](https://open.spotify.com/track/4I6U9gQBQUvZvMLPGldI6e) [TIDAL](https://tidal.com/track/1397775/u)
+52. **Heavy Metal Suicide** — Ringo Deathstarr — 14 plays — [Spotify](https://open.spotify.com/track/7aLk9C2flDpaoV8K8Vn0ML) [TIDAL](https://tidal.com/track/54359702/u)
+53. **Cowbella** — bar italia — 14 plays — [AM](https://music.apple.com/us/song/cowbella/1814836129) [TIDAL](https://tidal.com/track/462882206/u)
+54. **you made me realise** — my bloody valentine — 14 plays — [AM](https://music.apple.com/us/song/you-made-me-realise/1567655930) [TIDAL](https://tidal.com/track/184199390/u)
+55. **Trepanation** — Narrow Head — 14 plays — [AM](https://music.apple.com/us/song/trepanation/1650647977) [TIDAL](https://tidal.com/track/255177580/u)
+56. **Sunday** — Narrow Head — 14 plays — [AM](https://music.apple.com/us/song/sunday/1650647962) [TIDAL](https://tidal.com/track/255177579/u)
+57. **Intrapersonal** — Turnover — 14 plays — [AM](https://music.apple.com/us/song/intrapersonal/1493927661) [TIDAL](https://tidal.com/track/421069596/u)
+58. **Ugly Brunette** — Horse Jumper of Love — 14 plays — [AM](https://music.apple.com/us/song/ugly-brunette/1492128304) [TIDAL](https://tidal.com/track/125998784/u)
+59. **Baby Beluga** — Raffi — 14 plays — [AM](https://music.apple.com/us/song/baby-beluga/1440760465) [TIDAL](https://tidal.com/track/69927301/u)
+60. **In the Waiting Room** — A Country Western — 14 plays — [AM](https://music.apple.com/us/song/in-the-waiting-room/1514926281) [TIDAL](https://tidal.com/track/142583010/u)
+61. **Voicemail** — A Country Western — 14 plays — [AM](https://music.apple.com/us/song/voicemail/1514926280) [TIDAL](https://tidal.com/track/142583009/u)
+62. **Kick The Tragedy** — Drop Nineteens — 13 plays — [Spotify](https://open.spotify.com/track/40ABtf917Ghhi2tkQDNOdn) [TIDAL](https://tidal.com/track/2568122/u)
+63. **Fear of Flying** — Bowery Electric — 13 plays — [Spotify](https://open.spotify.com/track/4i1RRMLpGEDqT5vInUvwX7) [TIDAL](https://tidal.com/track/43652924/u)
+64. **Duelist** — True Widow — 13 plays — [Spotify](https://open.spotify.com/track/6FK0mNCgPa8XxeJ7CchOfW) [TIDAL](https://tidal.com/track/9723668/u)
+65. **Name Escape** — BODEGA — 13 plays — [Spotify](https://open.spotify.com/track/0eDJAbVGHJjEQ86e7vhGsJ) [TIDAL](https://tidal.com/track/299636552/u)
+66. **Elastic** — Joey Purp — 13 plays — [Spotify](https://open.spotify.com/track/4MAADpR6MjelkaZqe3Mgnv) [TIDAL](https://tidal.com/track/94923044/u)
+67. **Delano Door** — Narrow Head — 13 plays — [AM](https://music.apple.com/us/song/delano-door/1515646123) [TIDAL](https://tidal.com/track/143170453/u)
+68. **The Comedown** — Narrow Head — 13 plays — [AM](https://music.apple.com/us/song/the-comedown/1650648241) [TIDAL](https://tidal.com/track/255177589/u)
+69. **Breakup Song** — Narrow Head — 13 plays — [AM](https://music.apple.com/us/song/breakup-song/1650647985) [TIDAL](https://tidal.com/track/255177582/u)
+70. **Good** — A Country Western — 13 plays — [AM](https://music.apple.com/us/song/good/1514926285) [TIDAL](https://tidal.com/track/142583014/u)
+71. **Mussel** — A Country Western — 13 plays — [AM](https://music.apple.com/us/song/mussel/1514926279) [TIDAL](https://tidal.com/track/142583008/u)
+72. **brutal** — Olivia Rodrigo — 13 plays — [AM](https://music.apple.com/us/song/brutal/1560735471) [TIDAL](https://tidal.com/track/184786813/u)
+73. **Threshold** — Turnover — 13 plays — [AM](https://music.apple.com/us/song/threshold/1493927650) [TIDAL](https://tidal.com/track/421069593/u)
+74. **Sunglasses** — Black Country, New Road — 12 plays — [Spotify](https://open.spotify.com/track/1sT5Wh3SVv6nhs7lgPEnkl) [TIDAL](https://tidal.com/track/160225319/u)
+75. **Trip Like I Do** — The Crystal Method — 12 plays — [Spotify](https://open.spotify.com/track/0wcPVFqUw4435IwsQtLLTy) [TIDAL](https://tidal.com/track/35973692/u)
+76. **Turnstile Blues** — Autolux — 12 plays — [Spotify](https://open.spotify.com/track/1AhPF3fqcJklUGSjYNTQ9H) [TIDAL](https://tidal.com/track/22739366/u)
+77. **Without Stopping** — Bowery Electric — 12 plays — [Spotify](https://open.spotify.com/track/4G316jgYbgxSagagLzEW7G) [TIDAL](https://tidal.com/track/43652922/u)
+78. **In Amber** — DIIV — 12 plays — [Spotify](https://open.spotify.com/track/3x8l16ooLTDJXBUBZ8wrBN) [TIDAL](https://tidal.com/track/363687184/u)
+79. **Tohogd** — Angine de Poitrine — 12 plays — [Spotify](https://open.spotify.com/track/664mxd7tkS4Nc1ktjuY6C2) [TIDAL](https://tidal.com/track/367155060/u)
+80. **Grind** — trauma ray — 12 plays — [Spotify](https://open.spotify.com/track/5PZ4PpxVPW1GhzSUZFrovq) [TIDAL](https://tidal.com/track/108531945/u)
+81. **Nurse!** — bar italia — 12 plays — [Spotify](https://open.spotify.com/track/2gBHfUuzqb4JP662SOIX7O) [TIDAL](https://tidal.com/track/291642683/u)
+82. **A House Wife Love Song** — Starflyer 59 — 12 plays — [Spotify](https://open.spotify.com/track/57oNds15RN6allNb0YIPSD) [TIDAL](https://tidal.com/track/1379663/u)
+83. **Don't Forget Me** — Red Hot Chili Peppers — 12 plays — [AM](https://music.apple.com/us/song/dont-forget-me/945578425) [TIDAL](https://tidal.com/track/304863/u)
+84. **The World** — Narrow Head — 12 plays — [AM](https://music.apple.com/us/song/the-world/1650648067) [TIDAL](https://tidal.com/track/255177585/u)
+85. **Stateside** — PinkPantheress — 12 plays — [AM](https://music.apple.com/us/song/stateside/1806614783) [TIDAL](https://tidal.com/track/428570075/u)
+86. **Go Away** — Weezer — 12 plays — [AM](https://music.apple.com/us/song/go-away/1440853193) [TIDAL](https://tidal.com/track/77687061/u)
+87. **Treehouse** — Alex G — 12 plays — [AM](https://music.apple.com/us/song/treehouse/1606521938) [TIDAL](https://tidal.com/track/213556910/u)
+88. **Love Sick** — Narrow Head — 12 plays — [AM](https://music.apple.com/us/song/love-sick/1739843969) [TIDAL](https://tidal.com/track/355639737/u)
+89. **Dinosaur Stomp** — Mother Goose Club — 12 plays — [AM](https://music.apple.com/us/song/dinosaur-stomp/1613035911) [TIDAL](https://tidal.com/track/219616806/u)
+90. **Black Milk** — Massive Attack, Elizabeth Fraser — 11 plays — [Spotify](https://open.spotify.com/track/1Rezzt36ybaT2ZbDZpv83D) [TIDAL](https://tidal.com/track/115538452/u)
+91. **Fabienk** — Angine de Poitrine — 11 plays — [Spotify](https://open.spotify.com/track/4UXwfhy8RTOcH0QWJF8SMg) [TIDAL](https://tidal.com/track/497937118/u)
+92. **Crazy for You - Alternative Version (Demo Version)** — Slowdive — 11 plays — [Spotify](https://open.spotify.com/track/3fkGBlccVkaMmILxBB06nK) [TIDAL](https://tidal.com/track/4869533/u)
+93. **Duel Overhead Cam - Gold Album Version** — Starflyer 59 — 11 plays — [Spotify](https://open.spotify.com/track/5qdtZWNvNNh4GoTz7aDp60) [TIDAL](https://tidal.com/track/1379664/u)
+94. **Risk** — Deftones — 11 plays — [Spotify](https://open.spotify.com/track/0lqHgjNrXmtFroWDqwV1iQ) [TIDAL](https://tidal.com/track/3747519/u)
+95. **Mascara** — Deftones — 11 plays — [Spotify](https://open.spotify.com/track/4cLdpErILMO8Db8pQVAVcZ) [TIDAL](https://tidal.com/track/392565/u)
+96. **Hare Tarot Lies** — No Joy — 11 plays — [Spotify](https://open.spotify.com/track/5fDGpQG93lziai0ETXR6KF) [TIDAL](https://tidal.com/track/210956260/u)
+97. **Handful** — Father — 11 plays — [Spotify](https://open.spotify.com/track/0RKOQKuzVVWhiwzsCIo16f) [TIDAL](https://tidal.com/track/117257330/u)
+98. **Rosemary** — Deftones — 11 plays — [AM](https://music.apple.com/us/song/rosemary/567302386) [TIDAL](https://tidal.com/track/17793476/u)
+99. **Drinking the Juice Blues - Remastered 2025** — The Growlers — 11 plays — [Spotify](https://open.spotify.com/track/3m9Ei8w7GMUwQLt8aGU5WE) [TIDAL](https://tidal.com/track/467731270/u)
+100. **New Scream** — Turnover — 11 plays — [AM](https://music.apple.com/us/song/new-scream/1493926982) [TIDAL](https://tidal.com/track/421069582/u)
+101. **Bodega Birth** — BODEGA — 11 plays — [Spotify](https://open.spotify.com/track/2uCG1A5QI6SiSiJrVxJmls) [TIDAL](https://tidal.com/track/299636551/u)
+102. **Fine Day** — Narrow Head — 11 plays — [AM](https://music.apple.com/us/song/fine-day/1650648048) [TIDAL](https://tidal.com/track/255177583/u)
+103. **Once Upon a Freak** — Ringo Deathstarr — 11 plays — [AM](https://music.apple.com/us/song/once-upon-a-freak/1501782076) [TIDAL](https://tidal.com/track/133435478/u)
+104. **The Real** — Narrow Head — 11 plays — [AM](https://music.apple.com/us/song/the-real/1650647651) [TIDAL](https://tidal.com/track/255177577/u)
+105. **T.W.I.N.** — Narrow Head — 11 plays — [AM](https://music.apple.com/us/song/twin/1626293088) [TIDAL](https://tidal.com/track/355639736/u)
+106. **Harnessed in Slums** — Archers Of Loaf — 11 plays — [AM](https://music.apple.com/us/song/harnessed-in-slums/319696424) [Spotify](https://open.spotify.com/track/7l3y6BUHPXZEAy5PJKFCfc) [TIDAL](https://tidal.com/track/459803460/u)
+107. **Drive It All over Me** — my bloody valentine — 11 plays — [AM](https://music.apple.com/us/song/drive-it-all-over-me/1567655934) [TIDAL](https://tidal.com/track/184199394/u)
+108. **Diazepam** — Turnover — 11 plays — [AM](https://music.apple.com/us/song/diazepam/1493927300) [TIDAL](https://tidal.com/track/421069587/u)
+109. **Ensenada** — Sublime — 11 plays — [AM](https://music.apple.com/us/song/ensenada/1820485970) [TIDAL](https://tidal.com/track/463697371/u)
+110. **She's Rolling** — Parquet Courts — 10 plays — [Spotify](https://open.spotify.com/track/1VCVQiTQlYJq16mCs6xjag) [TIDAL](https://tidal.com/track/30032217/u)
+111. **Skull Eyes** — True Widow — 10 plays — [Spotify](https://open.spotify.com/track/6MCikBcltsEL7yFuEAihob) [TIDAL](https://tidal.com/track/396074829/u)
+112. **Y U Make It Hurt Like This** — Father — 10 plays — [Spotify](https://open.spotify.com/track/1FOj1t1mBx4yXxKN7Up9z0) [TIDAL](https://tidal.com/track/69006401/u)
+113. **Reflected** — DIIV — 10 plays — [Spotify](https://open.spotify.com/track/7nmsAYtZ8Fsmgv07x0S0Nw) [TIDAL](https://tidal.com/track/363687189/u)
+114. **Doers** — BODEGA — 10 plays — [Spotify](https://open.spotify.com/track/2L0FeqfIAs0Cc6x2sLfsCh) [TIDAL](https://tidal.com/track/202104610/u)
+115. **In Your Way** — Gleemer — 10 plays — [Spotify](https://open.spotify.com/track/0RLikYdZ4mltKZicGohFmg) [TIDAL](https://tidal.com/track/234696483/u)
+116. **The Coffin Was So Light I Thought It Might Float Away** — Eiafuawn — 10 plays — [Spotify](https://open.spotify.com/track/3kvgWXAQ54SRyLMHlW4zUF) [TIDAL](https://tidal.com/track/213999140/u)
+117. **HOLIDAY** — Turnstile — 10 plays — [Spotify](https://open.spotify.com/track/1dB0NylVkpjdOe8DiekIs7) [TIDAL](https://tidal.com/track/193913264/u)
+118. **D>E>A>T>H>M>E>T>A>L** — Panchiko — 10 plays — [AM](https://music.apple.com/us/song/deathmetal/6814986953) [TIDAL](https://tidal.com/track/563612368/u)
+119. **Bexy** — Karen Dió — 10 plays — [Spotify](https://open.spotify.com/track/5gtGsDTcUHFzQagjBBFiSh) [TIDAL](https://tidal.com/track/502657540/u)
+120. **Forever** — Luster — 10 plays — [AM](https://music.apple.com/us/song/forever/6785072831) [TIDAL](https://tidal.com/track/537714492/u)
+121. **Sick Ride** — Karen Dió — 10 plays — [Spotify](https://open.spotify.com/track/2ITXPxN3Q9uzEqZlCXS2IL) [TIDAL](https://tidal.com/track/354823842/u)
+122. **I Would Hate You If I Could** — Turnover — 10 plays — [AM](https://music.apple.com/us/song/i-would-hate-you-if-i-could/1493927656) [TIDAL](https://tidal.com/track/421069594/u)
+123. **Caroline** — Narrow Head — 10 plays — [AM](https://music.apple.com/us/song/caroline/1650648062) [TIDAL](https://tidal.com/track/255177584/u)
+124. **purepurepure** — Her New Knife — 10 plays — [AM](https://music.apple.com/us/song/purepurepure/1790523086) [TIDAL](https://tidal.com/track/411641408/u)
+125. **I Don't Want to Lose This** — Ringo Deathstarr — 10 plays — [AM](https://music.apple.com/us/song/i-dont-want-to-lose-this/1501782232) [TIDAL](https://tidal.com/track/133435486/u)
+126. **Keep It Moving** — Turnstile — 10 plays — [AM](https://music.apple.com/us/song/keep-it-moving/1279162493) [TIDAL](https://tidal.com/track/78301695/u)
+127. **Losing a Whole Year** — Third Eye Blind — 10 plays — [AM](https://music.apple.com/us/song/losing-a-whole-year/271978740) [TIDAL](https://tidal.com/track/1584207/u)
+128. **Dumb** — Nirvana — 10 plays — [AM](https://music.apple.com/us/song/dumb/1440859361) [TIDAL](https://tidal.com/track/79237101/u)
+129. **vitamin beauty** — Her New Knife — 10 plays — [AM](https://music.apple.com/us/song/vitamin-beauty/1790523088) [TIDAL](https://tidal.com/track/411641409/u)
+130. **True romance** — PinkPantheress — 10 plays — [AM](https://music.apple.com/us/song/true-romance/1710637202) [TIDAL](https://tidal.com/track/326610390/u)
+131. **The Dress Looks Nice on You** — Sufjan Stevens — 10 plays — [AM](https://music.apple.com/us/song/the-dress-looks-nice-on-you/586314418) [Spotify](https://open.spotify.com/track/74DrpM6tAWvcMu6Uxko9xb) [TIDAL](https://tidal.com/track/19336124/u)
+132. **Killin' On Demand** — Freddie Dredd — 10 plays — [AM](https://music.apple.com/us/song/killin-on-demand/1518857149) [TIDAL](https://tidal.com/track/145352469/u)
+133. **Man Next Door** — Massive Attack, Horace Andy — 9 plays — [Spotify](https://open.spotify.com/track/2Tz5THgkMOQeaW6DlqAlIa) [TIDAL](https://tidal.com/track/115538451/u)
+134. **Beat** — Bowery Electric — 9 plays — [Spotify](https://open.spotify.com/track/12iOM7n1XHIdxK1fRBJMs7) [TIDAL](https://tidal.com/track/43652920/u)
+135. **Horsehead** — DIIV — 9 plays — [Spotify](https://open.spotify.com/track/7aqYb7rp3EwsL2zWiR1UTa) [TIDAL](https://tidal.com/track/544767777/u)
+136. **unwind** — Glixen — 9 plays — [Spotify](https://open.spotify.com/track/4RvYafsdYCh7WEVZU2dJVt) [TIDAL](https://tidal.com/track/488398939/u)
+137. **Stoned and Starving** — Parquet Courts — 9 plays — [Spotify](https://open.spotify.com/track/2YpKV2BEmWBLIGEHBXrv0N) [TIDAL](https://tidal.com/track/349394155/u)
+138. **Blue Line Baby** — Nothing — 9 plays — [Spotify](https://open.spotify.com/track/4syzzi19vlAQOFDtipYyRL) [TIDAL](https://tidal.com/track/87875760/u)
+139. **Truisms 4 Dummies** — Headache — 9 plays — [Spotify](https://open.spotify.com/track/40oMDrqiESAbKzfnK6avpB) [TIDAL](https://tidal.com/track/294430559/u)
+140. **Slug Night** — No Joy — 9 plays — [Spotify](https://open.spotify.com/track/1sEyCU6yUrTMajVlNstl3i) [TIDAL](https://tidal.com/track/210956262/u)
+141. **Empty Words** — Bowery Electric — 9 plays — [Spotify](https://open.spotify.com/track/330w7iBKrHxlJwx3WMdHVr) [TIDAL](https://tidal.com/track/43652921/u)
+142. **Spiral Again** — Whirr — 9 plays — [AM](https://music.apple.com/us/song/spiral-again/6785072520) [TIDAL](https://tidal.com/track/537714489/u)
+143. **Girls @ (feat. Chance the Rapper)** — Joey Purp, Chance the Rapper — 9 plays — [Spotify](https://open.spotify.com/track/5p7sELomeqtq9ypH3VeVH1) [TIDAL](https://tidal.com/track/62578353/u)
+144. **Ya Ya** — Naked Giants — 9 plays — [Spotify](https://open.spotify.com/track/6fT8MY454un43H8lb6EyjS) [TIDAL](https://tidal.com/track/63533081/u)
+145. **Show Me the Truth of Your Love** — Ringo Deathstarr — 9 plays — [AM](https://music.apple.com/us/song/show-me-the-truth-of-your-love/1061194196) [TIDAL](https://tidal.com/track/54359704/u)
+146. **Fuct** — Money — 9 plays — [Spotify](https://open.spotify.com/track/75yrIKGSnzJxnmNgGqv5nF) [TIDAL](https://tidal.com/track/200528296/u)
+147. **Without Msg I Am Nothing - 2024 Remaster** — Mclusky — 9 plays — [Spotify](https://open.spotify.com/track/6mvrGntqZdIqPrOFJu5xRg) [TIDAL](https://tidal.com/track/153851809/u)
+148. **Humming** — Turnover — 9 plays — [AM](https://music.apple.com/us/song/humming/1493926984) [TIDAL](https://tidal.com/track/421069583/u)
+149. **Territorial Call of the Female** — BODEGA — 9 plays — [Spotify](https://open.spotify.com/track/72KVDc2IbRHukPqJ9CzKTX) [TIDAL](https://tidal.com/track/202104612/u)
+150. **Stellar** — Incubus — 9 plays — [AM](https://music.apple.com/us/song/stellar/187454389) [TIDAL](https://tidal.com/track/11343610/u)
+151. **Norf Norf** — Vince Staples — 9 plays — [Spotify](https://open.spotify.com/track/4uQ7wYsuL0DryknoDc11Hk) [TIDAL](https://tidal.com/track/46953056/u)
+152. **A/B Machines** — Sleigh Bells — 9 plays — [AM](https://music.apple.com/us/song/ab-machines/1596850653) [TIDAL](https://tidal.com/track/206265247/u)
+153. **FUN!** — Vince Staples — 9 plays — [Spotify](https://open.spotify.com/track/41uX0L4bro4KfKtDIIEFFe) [TIDAL](https://tidal.com/track/97782024/u)
+154. **Nervous Habits** — Narrow Head — 9 plays — [AM](https://music.apple.com/us/song/nervous-habits/1526194576) [TIDAL](https://tidal.com/track/150861482/u)
+155. **Guess What** — NODEGA, BODEGA — 9 plays — [Spotify](https://open.spotify.com/track/0yNDGDlznsV0dA6uJFsCJq) [TIDAL](https://tidal.com/track/498135155/u)
+156. **Cutting My Fingers Off** — Turnover — 9 plays — [AM](https://music.apple.com/us/song/cutting-my-fingers-off/1493926975) [TIDAL](https://tidal.com/track/421069580/u)
+157. **Horsey Girl Rider** — bar italia — 9 plays — [Spotify](https://open.spotify.com/track/7FiXcHKIWRZJzATCz61fTH) [TIDAL](https://tidal.com/track/291642690/u)
+158. **About a Girl** — Nirvana — 9 plays — [AM](https://music.apple.com/us/song/about-a-girl/669728225) [TIDAL](https://tidal.com/track/34983414/u)
+159. **Rot In Helvetica** — NODEGA, BODEGA — 9 plays — [Spotify](https://open.spotify.com/track/37VRfFpE86vSfeyLNlF8Fd) [TIDAL](https://tidal.com/track/498135156/u)
+160. **Stainless Steel** — Glitterer — 9 plays — [Spotify](https://open.spotify.com/track/3WauQpW8GSE6cCfHPDQoUn) [TIDAL](https://tidal.com/track/461799306/u)
+161. **Statuette On The Console** — BODEGA — 9 plays — [Spotify](https://open.spotify.com/track/3kKAxOQc8syy8yjG0pzGf7) [TIDAL](https://tidal.com/track/202104614/u)
+162. **Cool Job** — Telehealth — 9 plays — [Spotify](https://open.spotify.com/track/6skd9tRY8r0Gl9nQYmENK6) [TIDAL](https://tidal.com/track/495726447/u)
+163. **Outside!** — Vince Staples — 9 plays — [Spotify](https://open.spotify.com/track/1FVUFtrQnIqgwEXrRb2Qrr) [TIDAL](https://tidal.com/track/97782019/u)
+164. **punkt** — bar italia — 9 plays — [Spotify](https://open.spotify.com/track/1qEwd9Ri11ReUmBzWKSOx8) [TIDAL](https://tidal.com/track/291642684/u)
+165. **Throw It** — Father — 9 plays — [Spotify](https://open.spotify.com/track/3S8Gd1Hdw8jLLgeLceTl0d) [TIDAL](https://tidal.com/track/95091345/u)
+166. **Bloom** — Glare — 9 plays — [Spotify](https://open.spotify.com/track/2OhITAOj3KE9nOFTuZgnNe) [TIDAL](https://tidal.com/track/200001916/u)
+167. **Novacane** — Frank Ocean — 8 plays — [AM](https://music.apple.com/us/song/novacane/1445302721) [TIDAL](https://tidal.com/track/6887998/u)
+168. **Otherside** — Red Hot Chili Peppers — 8 plays — [AM](https://music.apple.com/us/song/otherside/945575411) [TIDAL](https://tidal.com/track/304806/u)
+169. **In Your Arms** — Ringo Deathstarr — 8 plays — [AM](https://music.apple.com/us/song/in-your-arms/1501782081) [TIDAL](https://tidal.com/track/133435481/u)
+170. **God Help the One's You Love** — Ringo Deathstarr — 8 plays — [AM](https://music.apple.com/us/song/god-help-the-ones-you-love/1501782074) [TIDAL](https://tidal.com/track/133435476/u)
+171. **Bobby** — Alex G — 8 plays — [AM](https://music.apple.com/us/song/bobby/1207995432) [TIDAL](https://tidal.com/track/73927947/u)
+172. **Against the World** — Luster — 8 plays — [AM](https://music.apple.com/us/song/against-the-world/6785072827) [TIDAL](https://tidal.com/track/537714491/u)
+173. **Digital Bath** — Deftones — 8 plays — [AM](https://music.apple.com/us/song/digital-bath/1099848723) [Spotify](https://open.spotify.com/track/2jSJm3Gv6GLxduWLenmjKS) [TIDAL](https://tidal.com/track/392531/u)
+174. **The LA Sound** — Weezer — 8 plays — [AM](https://music.apple.com/us/song/the-la-sound/6772365059) [TIDAL](https://tidal.com/track/533735299/u)
+175. **Teardrop** — Massive Attack, Elizabeth Fraser — 8 plays — [Spotify](https://open.spotify.com/track/67Hna13dNDkZvBpTXRIaOJ) [TIDAL](https://tidal.com/track/115538447/u)
+176. **In Slow Time** — Narrow Head — 8 plays — [AM](https://music.apple.com/us/song/in-slow-time/1526194575) [TIDAL](https://tidal.com/track/150861481/u)
+177. **His Love Just Washed Away** — Swirlies — 8 plays — [Spotify](https://open.spotify.com/track/3q0c9gm7FORbHbhRtnXQvL) [TIDAL](https://tidal.com/track/5802647/u)
+178. **Disease** — Ringo Deathstarr — 8 plays — [AM](https://music.apple.com/us/song/disease/1501782077) [TIDAL](https://tidal.com/track/133435479/u)
+179. **Night Tryst** — Narrow Head — 8 plays — [AM](https://music.apple.com/us/song/night-tryst/1515646120) [TIDAL](https://tidal.com/track/143170450/u)
+180. **Risingson** — Massive Attack — 8 plays — [Spotify](https://open.spotify.com/track/6ggJ6MceyHGWtUg1KLp3M1) [TIDAL](https://tidal.com/track/115538446/u)
+181. **12r** — Her New Knife — 8 plays — [AM](https://music.apple.com/us/song/12r/1790523091) [TIDAL](https://tidal.com/track/411641410/u)
+182. **Ember** — trauma ray — 8 plays — [Spotify](https://open.spotify.com/track/63Mzfr2bBt269MuqJbP0Tt) [TIDAL](https://tidal.com/track/376699247/u)
+183. **Just Like You** — Ringo Deathstarr — 8 plays — [AM](https://music.apple.com/us/song/just-like-you/1501782080) [TIDAL](https://tidal.com/track/133435480/u)
+184. **Raw Blue** — Whirr — 8 plays — [Spotify](https://open.spotify.com/track/5bBkizikIJJnZSixaJ5Hax) [TIDAL](https://tidal.com/track/473805761/u)
+185. **C.E.O.** — Weezer — 8 plays — [AM](https://music.apple.com/us/song/ceo/6772365052) [TIDAL](https://tidal.com/track/533735294/u)
+186. **Medicine** — Narrow Head — 8 plays — [Spotify](https://open.spotify.com/track/3R4BxYnIdB6GwbCZjk88af) [TIDAL](https://tidal.com/track/320292949/u)
+187. **Gazin** — Ringo Deathstarr — 8 plays — [AM](https://music.apple.com/us/song/gazin/1501782075) [TIDAL](https://tidal.com/track/133435477/u)
+188. **Between Tides** — DIIV — 8 plays — [Spotify](https://open.spotify.com/track/6JR0whKpbR6y3Fn7GXYWhV) [TIDAL](https://tidal.com/track/544767781/u)
+189. **Ashtray** — Narrow Head — 8 plays — [AM](https://music.apple.com/us/song/ashtray/1526185437) [TIDAL](https://tidal.com/track/150860580/u)
+190. **changer** — bar italia — 8 plays — [Spotify](https://open.spotify.com/track/2xsZaZI0rAKeF2aPWnMrGn) [TIDAL](https://tidal.com/track/291642689/u)
